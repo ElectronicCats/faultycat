@@ -7,11 +7,11 @@
 > v2.x hardware) has moved to
 > [FaultyCat-Firmware](https://github.com/ElectronicCats/FaultyCat-Firmware),
 > and the Python host CLI/TUI (`faultycmd`) has moved to
-> [faultycat-TUI](https://github.com/ElectronicCats/faultycat-TUI/).
+> [faultycat-tools](https://github.com/ElectronicCats/faultycat-tools).
 > See the **Firmware Repository** and **Python Tools Repository**
 > sections below.
 
-Faulty Cat is a low-cost Electromagnetic Fault Injection (EMFI) tool, designed specifically for self-study and hobbiest research.
+Faulty Cat is a low-cost Electromagnetic Fault Injection (EMFI) tool, designed specifically for self-study and hobbyist research.
 
 <a href="https://github.com/ElectronicCats/FaultyCat/wiki">
   <p align="center">
@@ -36,7 +36,7 @@ Faulty Cat is a low-cost Electromagnetic Fault Injection (EMFI) tool, designed s
   </a>
 </p>
 
-Faulty Cat is a high-end Electromagnetic Fault Injection (EMFI) tool a remix of the project [ChipSHOUTER PicoEMP](https://github.com/newaetech/chipshouter-picoemp) design optimization focused in rough order on (1) safe operation, (2) high performance, (3) usability, and finally (4) cost. This results in a tool that covers many use-cases, but may be overkill (and expensive) for many.
+Faulty Cat is a remix of [ChipSHOUTER PicoEMP](https://github.com/newaetech/chipshouter-picoemp), Colin O'Flynn's open-source, low-cost EMFI design. NewAE's ChipSHOUTER is the high-end tool; PicoEMP fills the gap at the lower end, with a design that puts (1) safe operation first, then (2) cost, (3) usability and (4) performance. Faulty Cat is based on that design: ported to KiCad, with changes to the BOM and dimensions, and a second fault-injection technique, voltage glitching (Crowbar).
 
 > **How the glitching works.** Firmware v3 ships two physical
 > fault-injection techniques — **EMFI** (electromagnetic) and
@@ -49,7 +49,7 @@ Faulty Cat is a high-end Electromagnetic Fault Injection (EMFI) tool a remix of 
 
 We have created this project in KiCad and looking for alternatives to some components, we have left aside the Raspberry Pico board to use the RP2040 directly in the design. Tested in our laboratory before going on sale, even so, it is a product that must be handled with care, read the instructions for use.
 
-Please **only** use Faulty Cat when you have purchased it from us and control it yourself, with full knowledge of the operation and risks. It is *not* designed for use in professional or educational environments, where tools are expected to meet safety certifications.
+Please **only** use Faulty Cat when you have purchased it from us and control it yourself, with full knowledge of the operation and risks. Faulty Cat is also used in workshops and classes, such as the [RP2350 glitching training exercise](https://www.hackster.io/electronic-cats/rp2350-as-a-controlled-glitching-platform-ee335e). In a class, an instructor who knows the device should run every session, and every participant should read the safety notes below before powering it on.
 
 
 **IMPORTANT**: The plastic shield is critical for safe operation. While the output itself is isolated from the input connections, you will still **easily shock yourself** on the exposed high-voltage capacitor and circuitry. **NEVER** operate the device without the shield.
@@ -109,7 +109,7 @@ The `faultycmd` host CLI/TUI has been moved to a different
 repository, to have a better version control, and issue tracking you
 will find it here:
 
-https://github.com/ElectronicCats/faultycat-TUI/
+https://github.com/ElectronicCats/faultycat-tools
 
 That repository covers installing and using `faultycmd` (venv setup
 on Linux, Windows, macOS, hotkeys, trigger polarity, trigger
